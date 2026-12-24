@@ -133,7 +133,7 @@ criteria and validation evidence.
 
 ---
 
-## 🎯 Project Overview
+## 🎯 Project Overview.
 
 Infrastructure drift is the divergence between Terraform state and the real Azure
 resources. Manual changes, failed deployments and policy overrides introduce configuration
